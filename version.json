@@ -3,8 +3,8 @@
   "versionCode": 1,
   "versionName": "1.0",
   "updateTitle": "VOLTEX PRO ENGINE",
-  "updateMessage": "Welcome to VOLTEX PRO ENGINE!",
-  "downloadUrl": "",
+  "updateMessage": "Official VOLTEX PRO ENGINE release is available!",
+  "downloadUrl": "https://github.com/VoltexProEngine/VOLTEX-PRO-ENGINE-UPDATES/releases/download/v1.0/VOLTEX.PRO.ENGINE_1.0.apk",
   "telegramUrl": "https://t.me/VoltexProEngine",
   "forceUpdate": false
 }
